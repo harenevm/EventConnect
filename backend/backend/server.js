@@ -31,7 +31,7 @@ const upload = multer({ storage });
 const db = mysql.createConnection({
   host: "localhost",
   user: "root",
-  password: "vmh646@mysql",
+  password: "sql@1212",
   database: "eventconnect"
 });
 
